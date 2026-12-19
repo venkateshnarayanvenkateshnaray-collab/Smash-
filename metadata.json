@@ -1,0 +1,6 @@
+{
+  "name": "SMASH HIT – Glass Destruction Challenge",
+  "description": "Travel through a futuristic 3D glass world, smash crystalline obstacles with metal balls, collect crystals, and survive all 5 stages to reach the final portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
